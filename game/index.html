@@ -14,6 +14,8 @@
 'use strict';
 // Lantern Runway — a chase-view flight game over a dusk valley.
 // Thread the glowing rings in order, then land on the lit runway.
+// Revised after screenshot review: peaks are drawn one triangle at a
+// time so the ridge shading stays clean against the dusk sky.
 // Keyboard: arrows / WASD steer and climb, Shift throttle, Space brake.
 // Mouse: hold and move to steer toward the pointer. R restarts, M mutes.
 const cv = document.getElementById('c'), ctx = cv.getContext('2d');
